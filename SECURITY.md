@@ -37,3 +37,4 @@ Si decides clonar o contribuir en estos repositorios, recuerda:
 ---
 *Gracias por ayudar a mantener estos proyectos seguros.*
 *Dios te siga bendiciendo y prosperando*
+*Cristo te Ama, no lo olvides*
